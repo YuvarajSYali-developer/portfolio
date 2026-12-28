@@ -239,8 +239,43 @@ export const projects: Project[] = [
     visualNote: "Illustrative SOC interface — not live traffic",
   },
   {
-    id: "gazeforge",
+    id: "arecagpt",
     number: "02",
+    title: "ArecaGPT",
+    subtitle: "Farm Assistant with an On-Device Leaf Model",
+    category: "Machine Learning · Mobile App",
+    accent: "#7AC496",
+    description:
+      "An Android app for my family's arecanut farm. It checks leaf photos with a model I trained, answers questions with Gemini and shows today's market prices.",
+    problem:
+      "A farmer who sees a sick palm needs to know what to look at next. A model that is sure and wrong does harm, so the app says when it is not sure, never names a pesticide, and names a disease only after a person has confirmed the sign.",
+    approach: [
+      "MobileNetV3 with a newly trained classifier head in PyTorch, exported to ONNX (17 MB) so the leaf check runs on the phone without internet.",
+      "Copies and bursts found with perceptual hashing and grouped by scene, to keep copies of a leaf out of the test.",
+      "Tested on whole photo sources left out of training. In an earlier experiment a random split gave 95% where unseen scenes gave about 80%.",
+      "Below 80% confidence the app answers “Not sure”.",
+    ],
+    results: [
+      { value: "92%", label: "Right when it answers, on photo sources it never trained on (earlier training method: 81%)" },
+      { value: "77%", label: "Of leaves get an answer; for the rest it says “Not sure” (earlier training method: 69%)" },
+    ],
+    details: [
+      "Trained on 4,608 public photos of 828 different subjects in 757 scenes.",
+      "Limits: only 31 healthy leaves in that test, the 80% line was chosen on the same leaves, and naming the exact disease is not reliable yet.",
+      "Chat and photo descriptions use Google Gemini; advice comes from checked farm texts, and prices from the Karnataka government's market site.",
+      "Leaf photos in the pictures and the video: Beena K. and Sangeetha V., Arecanut Disease Detection Dataset.",
+    ],
+    tags: ["PyTorch", "ONNX Runtime", "Flutter", "Kotlin", "Gemini API", "SQLite"],
+    links: [
+      { label: "Demo video", href: "https://drive.google.com/file/d/13Ov446FMj9FuZA9xd2FL0lUDi0iV0d3g/view?usp=sharing", kind: "video" },
+    ],
+    visual: "water",
+    image: "/images/projects/arecagpt.webp",
+    visualNote: "Screens from the real app",
+  },
+  {
+    id: "gazeforge",
+    number: "03",
     title: "GazeForge",
     subtitle: "Synthetic Eye Motion on Google's GNM Head",
     category: "3D Graphics · Synthetic Data · XR",
@@ -275,7 +310,7 @@ export const projects: Project[] = [
   },
   {
     id: "a-vital-pro",
-    number: "03",
+    number: "04",
     title: "A-VITAL PRO",
     subtitle: "Animal Health Disease Prediction",
     category: "Applied ML · Interactive 3D",
@@ -305,7 +340,7 @@ export const projects: Project[] = [
   },
   {
     id: "chess-guru",
-    number: "04",
+    number: "05",
     title: "Chess-Guru",
     subtitle: "AI Chess Error Prediction System",
     category: "ML Research · Interpretability",
@@ -337,7 +372,7 @@ export const projects: Project[] = [
   },
   {
     id: "civilinc",
-    number: "05",
+    number: "06",
     title: "CivilInc",
     subtitle: "Smart Civic Infrastructure Navigator",
     category: "Full-Stack · Civic Tech",
