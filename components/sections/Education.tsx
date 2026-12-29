@@ -16,7 +16,7 @@ export default function Education() {
   return (
     <section id={SECTION_IDS.education} className="relative scroll-mt-24 py-28 md:py-40">
       <div className="container-page">
-        <SectionHeading index="07" eyebrow="Education" title="Academic Foundation." />
+        <SectionHeading index="06" eyebrow="Education" title="Academic Foundation." />
         <motion.div
           className="grid gap-12 lg:grid-cols-12"
           initial="hidden"

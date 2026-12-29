@@ -150,9 +150,9 @@ export function NetGuardVisual() {
         </g>
       ))}
       <rect x="24" y="364" width="112" height="22" rx="11" fill="rgba(50,214,229,0.1)" stroke="rgba(50,214,229,0.35)" />
-      <text x="80" y="379" fill={C.cyan} fontSize="9" textAnchor="middle" style={mono}>F1 95.21%</text>
+      <text x="80" y="379" fill={C.cyan} fontSize="9" textAnchor="middle" style={mono}>F1 0.972</text>
       <rect x="144" y="364" width="118" height="22" rx="11" fill="rgba(98,138,255,0.1)" stroke="rgba(98,138,255,0.35)" />
-      <text x="203" y="379" fill={C.blue} fontSize="9" textAnchor="middle" style={mono}>ROC-AUC 0.9668</text>
+      <text x="203" y="379" fill={C.blue} fontSize="9" textAnchor="middle" style={mono}>ROC-AUC 0.974</text>
     </Frame>
   );
 }

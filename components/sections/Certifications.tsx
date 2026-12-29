@@ -12,7 +12,7 @@ export default function Certifications() {
     <section id={SECTION_IDS.certifications} aria-labelledby="cert-title" className="relative scroll-mt-24 pb-24 md:pb-36">
       <div className="container-page">
         <div className="mb-8 flex items-baseline justify-between gap-6 border-t border-line pt-4">
-          <span className="font-mono text-[0.7rem] tracking-[0.12em] text-fg-2">(08)</span>
+          <span className="font-mono text-[0.7rem] tracking-[0.12em] text-fg-2">(07)</span>
           <h2 id="cert-title" className="eyebrow !font-mono !tracking-[0.22em]">Certifications</h2>
         </div>
         <motion.ul initial="hidden" whileInView="show" viewport={viewportOnce} variants={stagger(0.06)}>

@@ -38,7 +38,7 @@ function Portrait() {
         <div aria-hidden className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-ink/90 to-transparent" />
         <figcaption className="absolute inset-x-0 bottom-0 p-5">
           <span className="block font-display text-base font-medium text-fg">{personal.name}</span>
-          <span className="block font-mono text-[0.6rem] uppercase tracking-[0.18em] text-fg-2">AI/ML Engineer · Researcher</span>
+          <span className="block font-mono text-[0.6rem] uppercase tracking-[0.18em] text-fg-2">Data Analytics · Applied ML</span>
         </figcaption>
       </div>
     </motion.figure>

@@ -18,7 +18,7 @@ export default function Skills() {
   return (
     <section id={SECTION_IDS.skills} className="relative scroll-mt-24 py-28 md:py-40">
       <div className="container-page">
-        <SectionHeading index="06" eyebrow="Technical Skills" title="The Toolkit." intro="Languages, frameworks and tools used across the projects and research above." />
+        <SectionHeading index="05" eyebrow="Technical Skills" title="The Toolkit." intro="Languages, frameworks and tools used across the projects and research above." />
 
         <div className="grid items-center gap-14 lg:grid-cols-12">
           <Reveal className="relative mx-auto w-full max-w-[520px] lg:col-span-5">

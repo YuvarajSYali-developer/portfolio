@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Magnetic } from "@/components/ui/magnetic";
 import { SocialIcon } from "@/components/ui/brand-icons";
 import { contact, personal, socials } from "@/lib/portfolio-data";
-import { RESUME_ONEPAGE_PATH, SECTION_IDS } from "@/lib/constants";
+import { SECTION_IDS } from "@/lib/constants";
 import { fadeUp, lineReveal, stagger, viewportOnce } from "@/lib/animations";
 
 function CopyEmail() {
@@ -70,7 +70,7 @@ export default function Contact() {
         variants={stagger(0.07)}
       >
         <motion.div variants={fadeUp} className="mb-14 flex items-baseline justify-between gap-6 border-t border-line pt-4 text-left">
-          <span className="font-mono text-[0.7rem] tracking-[0.12em] text-fg-2">(09)</span>
+          <span className="font-mono text-[0.7rem] tracking-[0.12em] text-fg-2">(08)</span>
           <span className="eyebrow">Contact</span>
         </motion.div>
 
@@ -108,13 +108,6 @@ export default function Contact() {
             </Button>
           </Magnetic>
         </motion.div>
-
-        <motion.p variants={fadeUp} className="mt-4 text-[0.8rem] text-muted">
-          Prefer a single page?{" "}
-          <a href={RESUME_ONEPAGE_PATH} download className="link-underline text-fg-2 hover:text-fg">
-            Download the one-page résumé
-          </a>
-        </motion.p>
 
         <motion.ul variants={fadeUp} className="mt-12 flex flex-wrap items-center justify-center gap-3" aria-label="Profiles">
           {profileLinks.map((s) => (

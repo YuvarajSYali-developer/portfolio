@@ -10,7 +10,6 @@ export const SECTION_IDS = {
   experience: "experience",
   projects: "projects",
   research: "research",
-  metrics: "metrics",
   skills: "skills",
   education: "education",
   certifications: "certifications",
@@ -32,7 +31,6 @@ export const NAV_ITEMS: { name: string; id: SectionId }[] = [
 
 /** Sections that are not in the nav map onto the nearest nav item for active-state tracking. */
 export const SECTION_TO_NAV: Partial<Record<SectionId, SectionId>> = {
-  metrics: "research",
   certifications: "education",
 };
 
@@ -44,4 +42,3 @@ export const HERO_MEDIA = {
 };
 
 export const RESUME_PATH = "/resume/Yuvaraj_S_Yali_Resume.pdf";
-export const RESUME_ONEPAGE_PATH = "/resume/Yuvaraj_S_Yali_Resume_OnePage.pdf";

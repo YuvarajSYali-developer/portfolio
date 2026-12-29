@@ -230,7 +230,7 @@ function ProjectCase({ project, variant }: { project: Project; variant: "wide" |
 }
 
 export default function Projects() {
-  const [first, second, third, fourth, ...rest] = projects;
+  const [first, second, third, ...rest] = projects;
 
   const goTo = (id: string) => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -244,7 +244,7 @@ export default function Projects() {
           index="03"
           eyebrow="Featured Projects"
           title="Selected Work."
-          intro="Six systems across ML engineering, mobile apps, 3D graphics and synthetic data, applied research and full-stack development."
+          intro="Three machine learning projects, each with its test result and its limits."
         />
 
         <Reveal>
@@ -275,9 +275,6 @@ export default function Projects() {
           <Reveal>
             <ProjectCase project={third} variant="left" />
           </Reveal>
-          <Reveal>
-            <ProjectCase project={fourth} variant="right" />
-          </Reveal>
           <div className="grid gap-8 md:gap-10 lg:grid-cols-2">
             {rest.map((p, i) => (
               <Reveal key={p.id} delay={i * 0.08} className="h-full">
@@ -287,7 +284,7 @@ export default function Projects() {
           </div>
         </div>
         <p className="mt-6 text-right font-mono text-[0.6rem] uppercase tracking-[0.16em] text-muted">
-          GazeForge and ArecaGPT show the real thing; the other project visuals are illustrative — see the live demos for the real interfaces.
+          ArecaGPT shows the real app; the other project visuals are illustrative — see the live demos for the real interfaces.
         </p>
       </div>
     </section>

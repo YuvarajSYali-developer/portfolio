@@ -35,8 +35,8 @@ const geistMono = localFont({
   display: "swap",
 });
 
-const title = `${personal.name} — AI/ML Engineer, Researcher & Software Developer`;
-const description = `${personal.subheadline} ECE undergraduate at Manipal Institute of Technology. Projects in network anomaly detection, EEG-based cognitive score prediction, chess error modelling and civic tech.`;
+const title = `${personal.name} — Data Analytics & Applied ML`;
+const description = `${personal.subheadline} ECE undergraduate at Manipal Institute of Technology. Experience at Porter and IIT Dharwad; paper accepted at IDEA 2026.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -47,7 +47,8 @@ export const metadata: Metadata = {
   creator: personal.name,
   keywords: [
     "Yuvaraj S Yali",
-    "AI/ML Engineer",
+    "Data Analytics",
+    "Applied ML",
     "Machine Learning",
     "Explainable AI",
     "EEG",
@@ -85,7 +86,7 @@ const jsonLd = {
   name: personal.name,
   url: SITE_URL,
   email: `mailto:${personal.email}`,
-  jobTitle: "AI/ML Engineer",
+  jobTitle: "Data Analytics & Applied ML",
   image: `${SITE_URL}${personal.photo}`,
   description: personal.shortBio,
   alumniOf: { "@type": "CollegeOrUniversity", name: education.institution },

@@ -1,6 +1,6 @@
 /**
  * Single source of truth for every piece of portfolio content.
- * All facts and links below come from the supplied resume (Nov 2026) and brief.
+ * Facts and numbers must match the résumé in /public/resume (last aligned Dec 2026).
  * Components read from here — never hardcode content in a section.
  */
 
@@ -13,15 +13,15 @@ export const personal = {
   displayName: "YUVARAJ S YALI",
   headline: ["Engineering Intelligence.", "Building What Matters."],
   subheadline:
-    "Exploring the intersection of Machine Learning, Intelligent Systems, Applied Research and Software Engineering.",
-  roles: ["AI/ML Engineer", "Researcher", "Software Developer"],
+    "I turn messy operational data into decisions, and build machine learning models that are tested honestly.",
+  roles: ["Data Analytics", "Applied ML"],
   metaLine: "Manipal Institute of Technology | Electronics & Communication Engineering",
   email: "yuvarajyali@gmail.com",
   resumePath: RESUME_PATH,
   photo: "/images/profile/yuvaraj-s-yali.webp",
-  currentStatus: "Business Intern at Porter HCV",
+  currentStatus: "Final-year ECE undergraduate, MIT Manipal",
   shortBio:
-    "AI/ML engineer and applied researcher combining electronics, computational intelligence, machine learning research and full-stack development.",
+    "Final-year ECE undergraduate working in data analytics and applied machine learning, with experience at Porter and IIT Dharwad.",
 };
 
 /* ───────────────────────── Highlights (quick-scan strip) ───────────────────────── */
@@ -29,8 +29,8 @@ export const personal = {
 export const highlights: { label: string; title: string; detail: string; href: string }[] = [
   { label: "Publication", title: "Paper accepted", detail: "IDEA 2026 · Springer LNNS", href: "#research" },
   { label: "Research", title: "Research Intern", detail: "IIT Dharwad · ML & DL models", href: "#experience" },
-  { label: "Industry", title: "Business Intern", detail: "Porter · Heavy Commercial Vehicles", href: "#experience" },
-  { label: "Civic tech", title: "Recommended for pilot", detail: "CivilInc · Shivamogga Smart City", href: "#civilinc" },
+  { label: "Industry", title: "Business Intern", detail: "Porter HCV · Jul–Dec 2026", href: "#experience" },
+  { label: "Civic tech", title: "Recommended for pilot", detail: "CivilInc · Shivamogga Smart City", href: "#experience" },
 ];
 
 /* ───────────────────────── Social ───────────────────────── */
@@ -71,14 +71,14 @@ export const about = {
   intro: [
     "I'm Yuvaraj S Yali, an Electronics and Communication Engineering undergraduate at Manipal Institute of Technology.",
     "My interests lie in building intelligent systems that bridge machine learning, software engineering and real-world problem solving.",
-    "From developing predictive machine learning models and explainable AI pipelines to building full-stack civic technology platforms and intelligent IoT systems, I enjoy taking ideas from research and turning them into practical applications.",
+    "At Porter I spent July to December 2026 finding out why heavy-vehicle orders fail, through 200+ calls and order data. My research and projects apply the same habit to machine learning: start from the real problem, and report what the model cannot do as well as what it can.",
   ],
   bento: [
     { key: "engineering", label: "Engineering", title: "Electronics & Communication", lines: ["Manipal Institute of Technology"] },
     { key: "intelligence", label: "Intelligence", title: "Machine Learning & Deep Learning", lines: ["Predictive modelling", "Explainable AI"] },
     { key: "research", label: "Research", title: "EEG-Based Cognitive Analysis", lines: ["Explainable AI", "Experimental evaluation"] },
-    { key: "development", label: "Development", title: "Full-Stack Engineering", lines: ["FastAPI / React / Python"] },
-    { key: "current", label: "Now", title: "Business Intern – Porter HCV", lines: ["Bengaluru, Karnataka"] },
+    { key: "development", label: "Development", title: "Full-Stack Engineering", lines: ["FastAPI / Vue / React / Python"] },
+    { key: "current", label: "Industry", title: "Business Intern – Porter HCV", lines: ["Jul–Dec 2026 · Bengaluru"] },
     { key: "interests", label: "Interests", title: "AI Research & Intelligent Systems", lines: ["Chess", "Data-driven problem solving"] },
   ],
 } as const;
@@ -111,15 +111,14 @@ export const experience: ExperienceItem[] = [
     shortName: "PORTER",
     role: "Business Intern – HCV",
     location: "Bengaluru, Karnataka",
-    date: "July 2026 – Present",
-    current: true,
+    date: "July 2026 – December 2026",
     description: [
-      "Driving business process improvement initiatives by analyzing operational data and identifying bottlenecks.",
-      "Recommending scalable solutions for business and operational efficiency.",
-      "Supporting market research, stakeholder coordination, performance tracking and strategic planning.",
-      "Leveraging Excel, data analysis and structured problem-solving to generate actionable operational insights.",
+      "Ran 200+ partner, driver and customer calls on outstation orders across 4 corridors and turned them into 15 management reports.",
+      "Diagnosed 2,219 cancelled 14ft orders from raw customer and partner remarks; vehicle-size mismatch, not driver behaviour, was the top evidenced cause.",
+      "Showed customers were not leaving on price: those who switched paid up to 40% more elsewhere for faster confirmation.",
+      "Built a pricing diagnostic on 342 Bengaluru–Mysore orders and scoped a Mumbai–Pune return-trip pilot: 171 partners called, 92% of those reached agreed to join.",
     ],
-    tags: ["Operations Analytics", "Process Improvement", "Market Research", "Excel", "Strategy"],
+    tags: ["Operations Analytics", "Root-Cause Analysis", "Customer Research", "Pricing", "Excel"],
     visual: "logistics",
   },
   {
@@ -146,11 +145,10 @@ export const experience: ExperienceItem[] = [
     date: "May 2025 – July 2025",
     note: "Political innovation startup · IIT KGP endorsed",
     description: [
-      "Selected to support digital initiatives involving political awareness, citizen engagement and governance reforms.",
-      "Contributed to research on AI-driven voter influence models.",
-      "Worked on public policy evaluation and data-driven outreach strategies.",
+      "Analysed voter data to build data-driven voter segments.",
+      "Drafted a policy-evaluation framework on top of those segments.",
     ],
-    tags: ["Policy Research", "AI Modelling", "Data-Driven Outreach", "Governance"],
+    tags: ["Policy Research", "Segmentation", "Data Analysis", "Governance"],
     visual: "policy",
     links: [
       { label: "Certificate", href: "https://certificate.givemycertificate.com/c/ebdb7715-2269-4fad-84c7-70b3fb8377d3" },
@@ -163,20 +161,22 @@ export const experience: ExperienceItem[] = [
     shortName: "SHIVAMOGGA SMART CITY",
     role: "Web Development Engineer Intern",
     location: "Shivamogga, Karnataka",
-    date: "June 2024 – July 2024",
+    date: "May 2025 – July 2025",
     note: "Government of India smart-city programme",
     description: [
-      "Independently conceptualized, designed and developed CivilInc, a full-stack civic-tech platform.",
+      "Independently designed and built CivilInc, a full-stack civic-tech platform (Vue 3, FastAPI, PostgreSQL).",
       "Implemented an end-to-end grievance redressal system.",
       "Developed cross-departmental coordination functionality.",
       "Built real-time municipal performance dashboards.",
-      "The project was officially recognized and recommended for pilot integration into government smart-city systems.",
+      "Recommended in writing by the Commissioner, Shivamogga City Corporation, for pilot implementation.",
+      "Its ML features (complaint routing, resolution time, project delay) were trained on simulated data.",
     ],
-    tags: ["Full-Stack", "Civic Tech", "FastAPI", "React", "Dashboards"],
+    tags: ["Full-Stack", "Civic Tech", "FastAPI", "Vue 3", "PostgreSQL"],
     visual: "smartcity",
     links: [
       { label: "Letter of recommendation", href: "https://drive.google.com/file/d/11FIlg5xBjwsjVPPxFTvyUpoKl7ZBqQMe/view" },
       { label: "CivilInc demo video", href: "https://drive.google.com/file/d/1-2umKmdAozOkQ_fgVM5R_CvBsdhk6MLK/view?usp=sharing" },
+      { label: "GitHub", href: "https://github.com/YuvarajSYali-developer/Civilinc---Submitted" },
     ],
   },
 ];
@@ -208,39 +208,8 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: "netguard-pro",
-    number: "01",
-    title: "NetGuard Pro",
-    subtitle: "Network Anomaly Detection",
-    category: "ML Engineering · Security",
-    accent: "#32D6E5",
-    description:
-      "A six-layer weighted ensemble system combining supervised and unsupervised anomaly detection methods to identify different forms of network threats.",
-    problem:
-      "Network threats take many forms — some resemble known attack patterns, others only appear as statistical deviations in traffic. A single detector tends to miss one kind or the other, and alerts without explanations are hard for analysts to act on.",
-    approach: [
-      "Weighted ensemble of supervised (XGBoost, Random Forest) and unsupervised (Isolation Forest, IQR, Z-Score, EWMA) detectors.",
-      "12 statistical flow-based features, with SMOTE to handle extreme class imbalance.",
-      "SHAP TreeExplainer with a 1,000-sample background set for per-alert feature attributions.",
-      "Real-time SOC dashboard with live traffic visualization and an attack simulator.",
-    ],
-    results: [
-      { value: "95.21%", label: "F1-Score" },
-      { value: "0.9668", label: "ROC-AUC" },
-    ],
-    details: [
-      "Metrics reported on cross-dataset evaluation.",
-      "Six detection layers combined through a weighted vote.",
-      "Explainability is computed per alert rather than only globally.",
-    ],
-    tags: ["XGBoost", "Random Forest", "Isolation Forest", "SMOTE", "SHAP", "EWMA"],
-    links: [{ label: "Live demo", href: "https://huggingface.co/spaces/YuvarajDeveloper/network_anamoly_detectors", kind: "demo" }],
-    visual: "netguard",
-    visualNote: "Illustrative SOC interface — not live traffic",
-  },
-  {
     id: "arecagpt",
-    number: "02",
+    number: "01",
     title: "ArecaGPT",
     subtitle: "Farm Assistant with an On-Device Leaf Model",
     category: "Machine Learning · Mobile App",
@@ -274,73 +243,8 @@ export const projects: Project[] = [
     visualNote: "Screens from the real app",
   },
   {
-    id: "gazeforge",
-    number: "03",
-    title: "GazeForge",
-    subtitle: "Synthetic Eye Motion on Google's GNM Head",
-    category: "3D Graphics · Synthetic Data · XR",
-    accent: "#8B7AFF",
-    description:
-      "Samsung PRISM XR Hackathon 2026 (Track 1) entry: textures and animates Google's GNM v3 head model in Blender, without remeshing it, with photoreal procedural textures and physiologically timed eye, eyelid and brow motion.",
-    problem:
-      "Gaze-estimation and XR systems need large amounts of labelled eye imagery. GazeForge generates it synthetically: realistic faces whose eyes, lids and head move the way real ones do, with exact per-frame labels.",
-    approach: [
-      "8 complete UDIM texture sets (4K skin, separate left/right irises, teeth, tongue) across 8 GNM identities and skin tones — seam-free because every texel is evaluated in 3D.",
-      "Saccades on the Baloh (1975) main-sequence profile, timed blinks, microsaccades, eye–head coordination (VOR) and Listing's-law fixation.",
-      "Eyelid and brow actions isolated from GNM's own expression basis by a masked ridge least-squares fit.",
-      "Left / Right / Generate Motion scripts render frames and MP4s with a per-frame motion JSON; a Timeline-animated .blend.",
-    ],
-    results: [
-      { value: "8", label: "Photoreal texture sets across 8 identities" },
-      { value: "1.1×10⁻⁷ m", label: "NumPy GNM evaluator vs Google's reference" },
-    ],
-    details: [
-      "Earlier V2 calibrated eye rig: 9/9 acceptance groups (63/63 checks); labels within 0.26 px of detected pupils.",
-      "Runs on Blender 4.2+ with only NumPy — no TensorFlow; Colab notebook for full-HD GPU renders.",
-      "Textures are procedural — no images of real people.",
-    ],
-    tags: ["Blender", "Python", "NumPy", "GNM v3", "Computer Vision", "Synthetic Data"],
-    links: [
-      { label: "GitHub", href: "https://github.com/YuvarajSYali-developer/GazeForge", kind: "github" },
-      { label: "Demo video", href: "/videos/gazeforge-demo.mp4", kind: "video", poster: "/videos/gazeforge-demo-poster.webp" },
-    ],
-    visual: "gazeforge",
-    image: "/images/projects/gazeforge.webp",
-    visualNote: "Renders from the project",
-  },
-  {
-    id: "a-vital-pro",
-    number: "04",
-    title: "A-VITAL PRO",
-    subtitle: "Animal Health Disease Prediction",
-    category: "Applied ML · Interactive 3D",
-    accent: "#8B7AFF",
-    description:
-      "A machine learning-based animal disease prediction platform designed for livestock health analysis, with an immersive interactive 3D diagnostic interface.",
-    problem:
-      "Livestock disease signs overlap heavily, and in borderline cases a single most-likely label can hide a serious alternative. The goal was a predictor that surfaces ranked possibilities in an interface that is fast and intuitive to read.",
-    approach: [
-      "XGBoost classifier trained on 8,000+ clinical records across 20 livestock diseases.",
-      "Custom top-3 probabilistic inference to reduce false negatives in borderline cases.",
-      "Three.js + GSAP web interface with a reactive 3D neural core visualizing diagnostic threat levels.",
-    ],
-    results: [
-      { value: "99.7%", label: "Reported model accuracy" },
-      { value: "<50ms", label: "Reported interface latency" },
-    ],
-    details: [
-      "20 livestock diseases covered.",
-      "Top-3 ranked output rather than a single hard label.",
-      "Real-time 3D visual feedback driven by prediction confidence.",
-    ],
-    tags: ["XGBoost", "Python", "Three.js", "GSAP", "Probabilistic Inference"],
-    links: [{ label: "Live demo", href: "https://animal-health-disease-prediction-model.onrender.com/", kind: "demo" }],
-    visual: "avital",
-    visualNote: "Representative diagnostic visual",
-  },
-  {
     id: "chess-guru",
-    number: "05",
+    number: "02",
     title: "Chess-Guru",
     subtitle: "AI Chess Error Prediction System",
     category: "ML Research · Interpretability",
@@ -350,59 +254,55 @@ export const projects: Project[] = [
     problem:
       "Engines tell players what the best move was, not why they tend to go wrong. Chess-Guru models when and where a human is likely to make a mistake, and explains it in terms a player can act on.",
     approach: [
-      "50,000 games (~3.6M moves) processed, with centipawn loss computed via Stockfish.",
-      "52 interpretable engineered features feeding a Random Forest baseline.",
+      "Board positions labelled with Stockfish 16: 1.82M of them for the CNN.",
+      "A 52-feature Random Forest as the baseline.",
       "Board-only CNN on an 8×8×14 tensor input, without engine-derived features.",
       "DeLong significance testing at 95% confidence intervals to compare models.",
     ],
     results: [
-      { value: "0.87", label: "Random Forest AUC" },
-      { value: "88%", label: "of 25 evaluated players reported actionable insights" },
+      { value: "0.774", label: "Test AUC for severe blunders, from the board alone" },
+      { value: "1.82M", label: "Stockfish-labelled positions used" },
     ],
     details: [
-      "Random Forest RMSE: 45.16.",
-      "Board-only CNN AUC: 0.774.",
-      "Evaluated players ranged from 1200 to 2200 ELO.",
+      "The Random Forest scored a higher AUC (0.87), but it used engine evaluations as inputs, which largely give the answer away. The board-only CNN is the fair result.",
       "Web-based move-by-move mistake detection and phase-wise reports.",
     ],
-    tags: ["Stockfish", "Random Forest", "CNN", "Feature Engineering", "DeLong Test"],
+    tags: ["CNN", "Stockfish", "FastAPI", "Random Forest", "DeLong Test"],
     links: [{ label: "Live demo", href: "https://huggingface.co/spaces/YuvarajDeveloper/chess-personal-coach", kind: "demo" }],
     visual: "chess",
     visualNote: "Illustrative board analysis",
   },
   {
-    id: "civilinc",
-    number: "06",
-    title: "CivilInc",
-    subtitle: "Smart Civic Infrastructure Navigator",
-    category: "Full-Stack · Civic Tech",
+    id: "netguard-pro",
+    number: "03",
+    title: "NetGuard Pro",
+    subtitle: "Network Anomaly Detection",
+    category: "ML Engineering · Security",
     accent: "#32D6E5",
     description:
-      "A full-stack civic-tech platform designed to support smart-city governance and digital service delivery.",
+      "A weighted ensemble of six detectors combining supervised and unsupervised anomaly detection methods to identify different forms of network threats.",
     problem:
-      "Municipal grievances move between departments with little visibility for citizens or officials. CivilInc gives them one system for reporting, routing and tracking, with data that can inform governance decisions.",
+      "Network threats take many forms — some resemble known attack patterns, others only appear as statistical deviations in traffic. A single detector tends to miss one kind or the other, and alerts without explanations are hard for analysts to act on.",
     approach: [
-      "Asynchronous FastAPI backend managing 5+ core entities, with a React frontend.",
-      "Redis caching with TTL-indexed keys to reduce ML inference latency.",
-      "Secure OAuth2 / JWT / Bcrypt authentication.",
-      "Predictive ML pipeline with a custom preprocessing layer for governance insights.",
+      "Weighted ensemble of supervised (XGBoost, Random Forest) and unsupervised (Isolation Forest, IQR, Z-Score, EWMA) detectors.",
+      "12 statistical flow features from ns-3-simulated traffic with 9 attack types.",
+      "SHAP attributions for every alert.",
+      "Real-time SOC dashboard with live traffic visualization and an attack simulator.",
     ],
     results: [
-      { value: "Pilot", label: "Recommended for pilot integration into government smart-city systems" },
-      { value: "5+", label: "Core entities in the async backend" },
+      { value: "0.972", label: "F1 on 12,044 held-out simulated flows" },
+      { value: "0.974", label: "ROC-AUC on the same flows" },
     ],
     details: [
-      "Built during the Shivamogga Smart City Limited internship.",
-      "End-to-end grievance redressal with cross-departmental coordination.",
-      "Real-time municipal performance dashboards.",
+      "Trained and tested on simulated traffic, not a live network.",
+      "XGBoost alone scores about the same as the full ensemble (F1 0.972).",
+      "Six detection layers combined through a weighted vote.",
+      "Explainability is computed per alert rather than only globally.",
     ],
-    tags: ["FastAPI", "React", "SQLAlchemy", "Redis", "OAuth2", "JWT", "Bcrypt"],
-    links: [
-      { label: "Demo video", href: "https://drive.google.com/file/d/1-2umKmdAozOkQ_fgVM5R_CvBsdhk6MLK/view?usp=sharing", kind: "video" },
-      { label: "GitHub", href: "https://github.com/YuvarajSYali-developer/Civilinc---Submitted", kind: "github" },
-    ],
-    visual: "civilinc",
-    visualNote: "Illustrative civic dashboard",
+    tags: ["XGBoost", "Random Forest", "Isolation Forest", "SHAP", "FastAPI"],
+    links: [{ label: "Live demo", href: "https://huggingface.co/spaces/YuvarajDeveloper/network_anamoly_detectors", kind: "demo" }],
+    visual: "netguard",
+    visualNote: "Illustrative SOC interface — not live traffic",
   },
 ];
 
@@ -451,9 +351,9 @@ export const research = {
 /* ───────────────────────── Skills ───────────────────────── */
 
 export const skillGroups: { group: string; items: string[] }[] = [
-  { group: "Programming", items: ["Python", "JavaScript ES6+", "C/C++"] },
-  { group: "Frontend", items: ["React", "Next.js", "Tailwind CSS", "shadcn/ui", "REST API Integration", "UI/UX"] },
-  { group: "Backend", items: ["FastAPI", "Flask", "Node.js", "Express.js", "SQLAlchemy", "SQLite"] },
+  { group: "Programming", items: ["Python", "SQL", "R", "JavaScript", "TypeScript", "C/C++"] },
+  { group: "Frontend", items: ["React", "Next.js", "Vue 3", "Tailwind CSS"] },
+  { group: "Backend", items: ["FastAPI", "Flask", "Node.js", "PostgreSQL", "SQLAlchemy", "SQLite"] },
   {
     group: "Machine Learning",
     items: ["PyTorch", "TensorFlow", "Scikit-learn", "XGBoost", "PyTorch Geometric", "Transformers", "CNN"],
@@ -492,25 +392,6 @@ export const iconCloudSlugs = [
   "pandas",
 ] as const;
 
-/* ───────────────────────── Metrics ───────────────────────── */
-
-export const metrics: {
-  value: number;
-  decimals?: number;
-  prefix?: string;
-  suffix?: string;
-  label: string;
-  context: string;
-  projectId: string;
-}[] = [
-  { value: 50000, label: "Chess games processed", context: "Chess-Guru", projectId: "chess-guru" },
-  { value: 3.6, decimals: 1, suffix: "M", prefix: "~", label: "Chess moves analysed", context: "Chess-Guru", projectId: "chess-guru" },
-  { value: 8000, suffix: "+", label: "Clinical records used", context: "A-VITAL PRO", projectId: "a-vital-pro" },
-  { value: 20, label: "Livestock diseases covered", context: "A-VITAL PRO", projectId: "a-vital-pro" },
-  { value: 95.21, decimals: 2, suffix: "%", label: "F1-Score", context: "NetGuard Pro", projectId: "netguard-pro" },
-  { value: 99.7, decimals: 1, suffix: "%", label: "Reported model accuracy", context: "A-VITAL PRO", projectId: "a-vital-pro" },
-];
-
 /* ───────────────────────── Education & certifications ───────────────────────── */
 
 export const education = {
@@ -543,11 +424,6 @@ export const certifications: { title: string; issuer?: string; detail?: string; 
     title: "Google Business Intelligence",
     issuer: "Google",
     href: "https://www.coursera.org/account/accomplishments/professional-cert/LPVEL7H0LJE6",
-  },
-  {
-    title: "Microsoft UX Design",
-    issuer: "Microsoft",
-    href: "https://www.coursera.org/account/accomplishments/professional-cert/543D2KLM2068",
   },
 ];
 
