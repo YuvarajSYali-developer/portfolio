@@ -49,7 +49,7 @@ export default function About() {
   const [lead, ...rest] = about.intro;
   const quickFacts = [
     { label: "Studying", value: "B.Tech ECE · MIT Manipal · 2027" },
-    { label: "Now", value: "Business Intern · Porter HCV" },
+    { label: "Recently", value: "Business Intern · Porter HCV" },
     { label: "Research", value: `Paper accepted · ${research.paper.venueShort}` },
   ];
 
