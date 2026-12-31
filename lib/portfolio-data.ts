@@ -128,10 +128,9 @@ export const experience: ExperienceItem[] = [
     role: "Research Intern – ML & DL Models",
     date: "May 2026 – June 2026",
     description: [
-      "Conducted machine learning and deep learning research under faculty supervision.",
-      "Worked on EEG-based cognitive analysis.",
-      "Explored model optimization and experimental evaluation.",
-      "Collaborated with the research group on applied AI research and academic publications.",
+      "Started a study predicting cognitive (MMSE) scores from EEG, with a 480-feature pipeline and 88 people.",
+      "Trained and compared 8 models, from classical ML to CNN and Transformer, with 5-fold cross-validation.",
+      "Completed the work with MIT Manipal faculty; it was accepted as a paper at IDEA 2026.",
     ],
     tags: ["Machine Learning", "Deep Learning", "EEG", "Model Optimization", "Experimental Evaluation"],
     visual: "eeg",
